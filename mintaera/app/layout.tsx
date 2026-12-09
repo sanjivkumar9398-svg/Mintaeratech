@@ -61,6 +61,10 @@ export const viewport: Viewport = { themeColor: "#0B2420" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN">
+      <head>
+        {/* load the hero background early (it is a CSS background, so the browser would otherwise find it late) */}
+        <link rel="preload" as="image" href="/hero/hero-silk.webp" type="image/webp" fetchPriority="high" />
+      </head>
       <body>
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <Header />

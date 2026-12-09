@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMeta, serviceSeo, serviceSchema, breadcrumbSchema, faqSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero, Heading, CardGrid, ProcessSteps, CtaBand } from "@/components/page";
@@ -15,8 +17,16 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const s = findService((await params).slug);
-  return { title: s ? `${s.title} Services | Mintaera Technologies` : "Services | Mintaera", description: s?.intro };
+  const slug = (await params).slug;
+  const s = findService(slug);
+  if (!s) return { title: "Services" };
+  const seo = serviceSeo[slug];
+  return pageMeta({
+    title: seo?.title ?? `${s.title} Services`,
+    description: seo?.description ?? s.intro,
+    path: `/services/${slug}/`,
+    keywords: [...(seo?.keywords ?? []), `${s.title} services`, `${s.title} company`, s.group],
+  });
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -27,6 +37,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
+      <JsonLd
+        data={[
+          serviceSchema({ name: serviceSeo[slugify(s.title)]?.title ?? `${s.title} Services`, description: serviceSeo[slugify(s.title)]?.description ?? s.intro, path: `/services/${slugify(s.title)}/`, category: s.group }),
+          breadcrumbSchema([{ name: "Services", path: "/services/" }, { name: s.title, path: `/services/${slugify(s.title)}/` }]),
+          faqSchema(common.faqs.map((f) => ({ q: fill(f.q, s.title), a: fill(f.a, s.title) }))),
+        ]}
+      />
       {/* 1. Hero */}
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }, { label: s.title }]}

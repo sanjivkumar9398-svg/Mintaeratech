@@ -50,7 +50,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         eyebrow={s.title}
         title={s.headline}
         intro={s.intro}
-        primary={{ label: "Book a Discovery Call", href: site.bookingUrl }}
+        primary={{ label: "Book a Discovery Call", href: site.contactUrl }}
         secondary={{ label: "See Our Work", href: "/case-studies/" }}
       />
 

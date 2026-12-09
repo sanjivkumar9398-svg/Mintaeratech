@@ -16,7 +16,7 @@ export const site = {
   addressShort: "115/116 Ajmer Road, Parshvanth Colony, Jaipur, RJ 302019, India", // footer
   legalName: "Mintaera Consulting LLP",
   // Every "Book a Discovery Call" button goes to the contact form.
-  contactUrl: "/contact/#contact-form",
+  contactUrl: "/contact/",
   socials: {
     linkedin: "https://www.linkedin.com/company/mintaera-tech/",
     x: "https://x.com/mintaeratech",

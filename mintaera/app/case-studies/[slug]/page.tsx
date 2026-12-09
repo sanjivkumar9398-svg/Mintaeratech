@@ -199,7 +199,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
               <p className="text-2xl font-light leading-snug">Sounds familiar? Let’s look at your situation together.</p>
               <p className="mt-3 text-sm font-light text-white/60">A 30-minute call with a senior engineer. No sales pitch, just honest next steps.</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href={site.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">Book a Discovery Call <ArrowRight size={16} /></a>
+                <a href={site.contactUrl} className="btn-primary">Book a Discovery Call <ArrowRight size={16} /></a>
                 <a href="/contact/" className="btn-ghost-dark">Contact Us</a>
               </div>
             </div>

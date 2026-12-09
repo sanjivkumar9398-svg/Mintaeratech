@@ -13,6 +13,7 @@ const nextConfig = {
       { source: "/case-studies/:file(.*\\.(?:webp|jpg|png))", headers: imageCache },
       { source: "/team/:path*", headers: imageCache },
       { source: "/clients/:path*", headers: imageCache },
+      { source: "/menu/:path*", headers: imageCache },
       { source: "/:file(world-dots\\.webp|og-image\\.png)", headers: imageCache },
     ];
   },

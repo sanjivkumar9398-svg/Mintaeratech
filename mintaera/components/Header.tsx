@@ -111,12 +111,16 @@ function IndustriesMenu() {
           </li>
         </ul>
       </div>
-      <aside className="flex w-[260px] shrink-0 flex-col justify-between bg-ink-900 p-6 text-white">
-        <div>
+      <aside className="relative flex w-[260px] shrink-0 flex-col justify-between overflow-hidden bg-ink-900 p-6 text-white">
+        {/* glass-tower photo with a teal tint so the text stays readable */}
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url(/menu/industries-glass.webp)" }} aria-hidden />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0B2420]/90 via-[#0B2420]/40 to-[#0B2420]/85" aria-hidden />
+        <div className="absolute inset-0 bg-brand/10 mix-blend-color" aria-hidden />
+        <div className="relative">
           <p className="text-[11px] uppercase tracking-[0.16em] text-brand-300">Not listed?</p>
           <p className="mt-3 text-lg font-light leading-snug">Our process works in any industry where software drives revenue.</p>
         </div>
-        <a href="/contact/" className="btn-primary mt-6 !py-2.5">Talk to us <ArrowRight size={14} /></a>
+        <a href="/contact/" className="btn-primary relative mt-6 !py-2.5">Talk to us <ArrowRight size={14} /></a>
       </aside>
     </div>
   );

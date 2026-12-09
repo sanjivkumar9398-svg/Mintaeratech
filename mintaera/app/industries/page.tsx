@@ -1,18 +1,24 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { ArrowUpRight } from "lucide-react";
 import { PageHero, CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
 import { industryDetails } from "@/content/industries";
 import { slugify } from "@/content/services";
 
-export const metadata: Metadata = {
-  title: "Industries | Mintaera Technologies",
-  description: "Deep domain knowledge across fintech, insurance, healthcare, retail, manufacturing, logistics and real estate.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Industries: Fintech, Insurance, Healthcare & More",
+  description: "Software, data and AI solutions for fintech, BFSI, insurance, healthcare, retail and eCommerce, manufacturing, logistics and real estate. Industry-specific technology services from Mintaera.",
+  path: "/industries/",
+  keywords: ["industry software solutions","fintech software development","insurance software development","healthcare software development","manufacturing analytics","logistics software"],
+});
 
 export default function IndustriesPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Industries", path: "/industries/" }])} />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Industries" }]}
         eyebrow="Industry expertise"

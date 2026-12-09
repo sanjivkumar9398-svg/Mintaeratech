@@ -28,7 +28,7 @@ export default function AboutPage() {
         title={about.hero.title}
         accent={about.hero.accent}
         intro={about.hero.intro}
-        primary={{ label: "Book a Discovery Call", href: site.bookingUrl }}
+        primary={{ label: "Book a Discovery Call", href: site.contactUrl }}
         secondary={{ label: "See Our Work", href: "/case-studies/" }}
       />
 

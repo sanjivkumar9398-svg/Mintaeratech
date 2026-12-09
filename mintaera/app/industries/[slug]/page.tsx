@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta, industrySeo, breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, Check } from "lucide-react";
 import { PageHero, Heading, CardGrid, ProcessSteps, CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
 import Faq from "@/components/Faq";
-import { industryDetails, findIndustry } from "@/content/industries";
+import { industryDetails, findIndustry, industrySlug } from "@/content/industries";
 import { groupCommon, slugify } from "@/content/services";
 import { stats, site } from "@/content/site";
 
@@ -13,8 +15,15 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const ind = findIndustry((await params).slug);
-  return { title: ind ? `${ind.name} Technology Services | Mintaera` : "Industries | Mintaera", description: ind?.intro };
+  const slug = (await params).slug;
+  const ind = findIndustry(slug);
+  if (!ind) return { title: "Industries" };
+  return pageMeta({
+    title: `${ind.name} Software Development & AI Solutions`,
+    description: ind.intro,
+    path: `/industries/${slug}/`,
+    keywords: [...(industrySeo[slug] ?? []), `${ind.name} software solutions`, `${ind.name} technology services`],
+  });
 }
 
 export default async function IndustryPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -24,6 +33,13 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
+      <JsonLd
+        data={[
+          serviceSchema({ name: `${ind.name} Software Development & AI Solutions`, description: ind.intro, path: `/industries/${industrySlug(ind.name)}/`, category: ind.name }),
+          breadcrumbSchema([{ name: "Industries", path: "/industries/" }, { name: ind.name, path: `/industries/${industrySlug(ind.name)}/` }]),
+          faqSchema(ind.faqs),
+        ]}
+      />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Industries", href: "/industries/" }, { label: ind.name }]}
         eyebrow={ind.name}

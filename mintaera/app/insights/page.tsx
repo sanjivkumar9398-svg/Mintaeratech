@@ -1,18 +1,24 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { ArrowUpRight } from "lucide-react";
 import { PageHero, CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
 import { articles } from "@/content/insights";
 
-export const metadata: Metadata = {
-  title: "Insights | Mintaera Technologies",
-  description: "Practical articles on AI, software, cloud and growth for business and technology leaders.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Insights: AI, Software, Cloud & Data Articles",
+  description: "Practical guides on AI readiness, rescuing software projects, cloud cost savings, build vs buy decisions and turning data into revenue, from the Mintaera team.",
+  path: "/insights/",
+  keywords: ["AI readiness checklist","software project management","cloud cost savings","build vs buy software","data strategy articles"],
+});
 
 export default function InsightsPage() {
   const [featured, ...rest] = articles;
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Insights", path: "/insights/" }])} />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Insights" }]}
         eyebrow="Insights & resources"

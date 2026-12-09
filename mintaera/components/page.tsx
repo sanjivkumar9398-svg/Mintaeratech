@@ -167,7 +167,7 @@ export function CtaBand({ title = "Let’s talk about", accent = "what you’re 
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
-          <a href={site.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn-white">
+          <a href={site.contactUrl} className="btn-white">
             Book a Discovery Call <ArrowRight size={16} />
           </a>
           <a href="/contact/" className="btn-ghost-dark">Contact Us</a>

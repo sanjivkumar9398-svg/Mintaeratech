@@ -36,7 +36,7 @@ export function Hero() {
             {hero.body}
           </p>
           <div className="mt-10 flex flex-wrap gap-3 animate-pop" style={{ animationDelay: "550ms" }}>
-            <a href={site.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn-white">
+            <a href={site.contactUrl} className="btn-white">
               {hero.primaryCta} <ArrowRight size={16} />
             </a>
             <a href="#work" className="btn-ghost-dark">{hero.secondaryCta}</a>

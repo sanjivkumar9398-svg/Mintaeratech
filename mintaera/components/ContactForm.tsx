@@ -71,7 +71,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="relative rounded-3xl bg-white p-7 text-ink shadow-[0_40px_80px_-30px_rgba(0,0,0,.5)] md:p-10">
+    <form id="contact-form" onSubmit={onSubmit} className="relative scroll-mt-28 rounded-3xl bg-white p-7 text-ink shadow-[0_40px_80px_-30px_rgba(0,0,0,.5)] md:p-10">
       <h3 className="text-2xl font-light">Tell us about your project</h3>
       <p className="mt-1 text-sm text-ink/50">It takes less than a minute.</p>
       <div className="mt-8 grid gap-4 sm:grid-cols-2">

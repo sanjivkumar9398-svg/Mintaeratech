@@ -29,6 +29,7 @@ export async function POST(req: Request) {
     email: str(body.email, 200),
     company: str(body.company, 200),
     message: str(body.message, 5000),
+    preferred: str(body.preferred, 120),
     page: str(body.page, 500),
     source: str(body.source, 500),
   };
@@ -48,7 +49,16 @@ export async function POST(req: Request) {
     const res = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...lead, secret }),
+      // The optional preferred call time goes at the top of the message, so it shows in the sheet and the alert email.
+      body: JSON.stringify({
+        name: lead.name,
+        email: lead.email,
+        company: lead.company,
+        message: lead.preferred ? `Preferred call time: ${lead.preferred}\n\n${lead.message}` : lead.message,
+        page: lead.page,
+        source: lead.source,
+        secret,
+      }),
       redirect: "follow",
       cache: "no-store",
     });

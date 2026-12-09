@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMeta, articleSchema, breadcrumbSchema, caseStudySeoTitle } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import { PageHero, Heading } from "@/components/page";
@@ -12,8 +14,17 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const c = findCaseStudy((await params).slug);
-  return { title: c ? `${c.title} | Mintaera Case Study` : "Case Study | Mintaera", description: c?.summary };
+  const slug = (await params).slug;
+  const c = findCaseStudy(slug);
+  if (!c) return { title: "Case Study" };
+  return pageMeta({
+    title: caseStudySeoTitle[slug] ?? c.title,
+    description: c.summary,
+    path: `/case-studies/${slug}/`,
+    type: "article",
+    image: c.image,
+    keywords: [`${c.service} case study`, `${c.industry} case study`, c.service, c.industry, ...c.facts.filter((f) => f.label === "Platform").map((f) => f.value)],
+  });
 }
 
 export default async function CaseStudyPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -23,6 +34,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
   return (
     <>
+      <JsonLd
+        data={[
+          articleSchema({ type: "Article", title: c.title, description: c.summary, path: `/case-studies/${c.slug}/`, image: c.image }),
+          breadcrumbSchema([{ name: "Case Studies", path: "/case-studies/" }, { name: c.title, path: `/case-studies/${c.slug}/` }]),
+        ]}
+      />
       {/* 1. Hero + project facts */}
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Case Studies", href: "/case-studies/" }, { label: `${c.industry} · ${c.service}` }]}

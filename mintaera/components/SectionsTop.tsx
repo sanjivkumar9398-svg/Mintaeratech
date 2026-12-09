@@ -10,10 +10,10 @@ export function Hero() {
       id="top" data-header="dark"
       className="relative overflow-hidden bg-ink-900 pb-24 pt-36 text-white md:pb-32 md:pt-44"
     >
-      {/* background photo: dark teal satin folds (swap /public/hero/hero-silk.jpg to change it) */}
+      {/* background photo: dark teal satin folds (swap /public/hero/hero-silk.webp to change it) */}
       <div
         className="absolute inset-0 scale-105 animate-[heroDrift_28s_ease-in-out_infinite_alternate] bg-cover bg-center"
-        style={{ backgroundImage: "url(/hero/hero-silk.jpg)" }}
+        style={{ backgroundImage: "url(/hero/hero-silk.webp)" }}
       />
       {/* fade so the headline stays readable */}
       <div

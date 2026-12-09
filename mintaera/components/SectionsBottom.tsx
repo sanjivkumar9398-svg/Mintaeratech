@@ -195,7 +195,7 @@ export function Footer() {
       {/* dotted world map */}
       <div
         className="pointer-events-none absolute inset-0 bg-contain bg-center bg-no-repeat opacity-[0.07]"
-        style={{ backgroundImage: "url(/world-dots.png)" }}
+        style={{ backgroundImage: "url(/world-dots.webp)" }}
         aria-hidden
       />
 

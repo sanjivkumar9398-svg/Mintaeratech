@@ -26,7 +26,7 @@ export function PageHero({
 }) {
   return (
     <section data-header="dark" className="relative overflow-hidden bg-ink-900 pb-20 pt-32 text-white md:pb-24 md:pt-40">
-      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url(/hero/hero-silk.jpg)" }} />
+      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url(/hero/hero-silk.webp)" }} />
       <div
         className="absolute inset-0"
         style={{ background: "linear-gradient(105deg, #0B2420 0%, rgba(11,36,32,.9) 40%, rgba(11,36,32,.5) 100%)" }}

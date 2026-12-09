@@ -25,7 +25,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Contact", path: "/contact/" }])} />
     <section data-header="dark" className="relative overflow-hidden bg-ink-900 pb-24 pt-32 text-white md:pt-40">
-      <div className="absolute inset-0 bg-cover bg-center opacity-60" style={{ backgroundImage: "url(/hero/hero-silk.jpg)" }} />
+      <div className="absolute inset-0 bg-cover bg-center opacity-60" style={{ backgroundImage: "url(/hero/hero-silk.webp)" }} />
       <div className="absolute inset-0" style={{ background: "linear-gradient(105deg, #0B2420 0%, rgba(11,36,32,.92) 45%, rgba(11,36,32,.7) 100%)" }} />
       <div className="container relative grid gap-14 lg:grid-cols-[1fr_1.1fr]">
         <div>

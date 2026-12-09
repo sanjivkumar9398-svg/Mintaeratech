@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { Mail, MapPin, CalendarDays, ArrowUpRight } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 import { Reveal } from "@/components/ui";
 import { LinkedinIcon, XIcon, InstagramIcon } from "@/components/SocialIcons";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Contact | Mintaera Technologies",
-  description: "Tell us what you’re building. We reply within one business day.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Contact Us: Hire Developers or Start a Project",
+  description: "Talk to Mintaera about custom software, AI, data or hiring dedicated developers. Email business@mintaeratech.com or send your brief; we reply within one business day.",
+  path: "/contact/",
+  keywords: ["contact Mintaera","hire developers India","software development quote","AI consulting enquiry","staff augmentation enquiry"],
+});
 
 export default function ContactPage() {
   const socials = [
@@ -17,6 +22,8 @@ export default function ContactPage() {
     { Icon: InstagramIcon, href: site.socials.instagram, label: "Instagram" },
   ];
   return (
+    <>
+      <JsonLd data={breadcrumbSchema([{ name: "Contact", path: "/contact/" }])} />
     <section data-header="dark" className="relative overflow-hidden bg-ink-900 pb-24 pt-32 text-white md:pt-40">
       <div className="absolute inset-0 bg-cover bg-center opacity-60" style={{ backgroundImage: "url(/hero/hero-silk.jpg)" }} />
       <div className="absolute inset-0" style={{ background: "linear-gradient(105deg, #0B2420 0%, rgba(11,36,32,.92) 45%, rgba(11,36,32,.7) 100%)" }} />
@@ -62,5 +69,6 @@ export default function ContactPage() {
         </Reveal>
       </div>
     </section>
+    </>
   );
 }

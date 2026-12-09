@@ -27,7 +27,7 @@ All website text lives in the `content/` folder:
 Anything in `[square brackets]` or shown as `XX` is a placeholder. Replace it before going live.
 Privacy and Terms pages (`app/privacy`, `app/terms`) are templates: have them reviewed by your legal advisor.
 
-Case study photos: add images to `public/case-studies/` named `insurance.jpg`, `fintech.jpg`, `retail.jpg`, `manufacturing.jpg`.
+Case study photos live in `public/case-studies/` as WebP (shown on the site) plus a JPG copy (used for link previews). To change one, add both files under a new name and update `image` in `content/caseStudies.ts`. Images are cached by browsers for 30 days, so always use a new file name when replacing a picture.
 
 ## Pages
 

@@ -1,18 +1,24 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero, Heading, ProcessSteps, CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
 import { services, megaServices, process } from "@/content/site";
 import { slugify } from "@/content/services";
 
-export const metadata: Metadata = {
-  title: "Services | Mintaera Technologies",
-  description: "Engineering, Data & AI, Consulting & Teams and Optimization services from Mintaera Technologies.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Software Development, AI, Data & IT Staffing Services",
+  description: "Explore Mintaera services: custom software, web and mobile apps, cloud and DevOps, AI and generative AI, data engineering, Power BI, IT staff augmentation, dedicated teams and QA.",
+  path: "/services/",
+  keywords: ["software development services","AI development services","data engineering services","Power BI consulting","IT staff augmentation","dedicated development team","cloud and DevOps services"],
+});
 
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Services", path: "/services/" }])} />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
         eyebrow="Our capabilities"

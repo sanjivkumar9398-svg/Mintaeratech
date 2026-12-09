@@ -17,7 +17,6 @@ export const site = {
   legalName: "Mintaera Consulting LLP",
   // Every "Book a Discovery Call" button goes to the contact form.
   contactUrl: "/contact/#contact-form",
-  bookingUrl: "/contact/#contact-form", // (old name, removed in the next commit)
   socials: {
     linkedin: "https://www.linkedin.com/company/mintaera-tech/",
     x: "https://x.com/mintaeratech",

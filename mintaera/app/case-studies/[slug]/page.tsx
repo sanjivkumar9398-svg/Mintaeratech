@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: c.summary,
     path: `/case-studies/${slug}/`,
     type: "article",
-    image: c.image,
+    image: c.image.replace(/\.webp$/, ".jpg"),
     keywords: [`${c.service} case study`, `${c.industry} case study`, c.service, c.industry, ...c.facts.filter((f) => f.label === "Platform").map((f) => f.value)],
   });
 }

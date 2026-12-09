@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { breadcrumbSchema } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { pageMeta } from "@/lib/seo";
-import { Mail, MapPin, CalendarDays, ArrowUpRight } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 import { Reveal } from "@/components/ui";
 import { LinkedinIcon, XIcon, InstagramIcon } from "@/components/SocialIcons";
@@ -45,10 +45,6 @@ export default function ContactPage() {
               <a href={`mailto:${site.email}`} className="flex items-center gap-4 text-white/85 transition hover:text-brand-300">
                 <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/5"><Mail size={18} /></span>
                 {site.email}
-              </a>
-              <a href={site.bookingUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-white/85 transition hover:text-brand-300">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/5"><CalendarDays size={18} /></span>
-                Book a 30-minute call <ArrowUpRight size={15} />
               </a>
               <p className="flex items-start gap-4 text-white/85">
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/5"><MapPin size={18} /></span>

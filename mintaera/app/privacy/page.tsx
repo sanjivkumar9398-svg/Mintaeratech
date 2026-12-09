@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { PageHero } from "@/components/page";
 
-export const metadata: Metadata = { title: "Privacy Policy | Mintaera Technologies" };
+export const metadata: Metadata = pageMeta({ title: "Privacy Policy", description: "Privacy Policy for the Mintaera Technologies website and services.", path: "/privacy/" });
 
 // ⚠ Template text: have this reviewed by your legal advisor before going live.
 const sections = [
@@ -18,6 +21,7 @@ const sections = [
 export default function Page() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Privacy Policy", path: "/privacy/" }])} />
       <PageHero crumbs={[{ label: "Home", href: "/" }, { label: "Privacy Policy" }]} eyebrow="Legal" title="Privacy Policy" intro="Last updated: [date]" />
       <section className="bg-white py-16 md:py-24">
         <div className="container max-w-3xl">

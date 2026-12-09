@@ -10,25 +10,59 @@ import "./globals.css";
 import Header from "@/components/Header";
 import { Footer } from "@/components/SectionsBottom";
 import BackToTop from "@/components/BackToTop";
+import JsonLd from "@/components/JsonLd";
+import { SITE_URL, OG_IMAGE, baseKeywords, organizationSchema, websiteSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Mintaera | Your team and your AI, sorted.",
-  description:
-    "Mintaera is a growth partner for software engineering, data & AI, consulting and optimization. Business Growth. Sales Strategy. Revenue Acceleration.",
-  icons: { icon: "/favicon.svg" },
-  openGraph: {
-    title: "Mintaera | Your team and your AI, sorted.",
-    description: "Software, data & AI, consulting and optimization for companies that choose to grow.",
-    type: "website",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Mintaera | Software, AI & IT Staff Augmentation Company",
+    template: "%s | Mintaera",
   },
+  description:
+    "Custom software, AI and generative AI, data engineering, Power BI and IT staff augmentation. Mintaera Technologies, Jaipur, India, serving clients worldwide.",
+  keywords: baseKeywords,
+  applicationName: "Mintaera Technologies",
+  authors: [{ name: "Mintaera Technologies", url: SITE_URL }],
+  creator: "Mintaera Technologies",
+  publisher: "Mintaera Technologies",
+  category: "technology",
+  icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
+  alternates: { canonical: SITE_URL + "/" },
+  openGraph: {
+    type: "website",
+    url: SITE_URL + "/",
+    siteName: "Mintaera Technologies",
+    locale: "en_IN",
+    title: "Mintaera Technologies | Your team and your AI, sorted.",
+    description: "Custom software, AI, data and IT staff augmentation for companies that choose to grow. Jaipur, India · serving clients worldwide.",
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Mintaera Technologies: Your team and your AI, sorted." }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@mintaeratech",
+    title: "Mintaera Technologies | Your team and your AI, sorted.",
+    description: "Custom software, AI, data and IT staff augmentation for companies that choose to grow.",
+    images: [OG_IMAGE],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+  },
+  formatDetection: { telephone: false, address: false, email: false },
+  // Google Search Console: set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION in Vercel (the code from the HTML-tag method).
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
+  other: { "geo.region": "IN-RJ", "geo.placename": "Jaipur", "geo.position": "26.9124;75.7873", ICBM: "26.9124, 75.7873" },
 };
 
 export const viewport: Viewport = { themeColor: "#0B2420" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body>
+        <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <Header />
         <main>{children}</main>
         <Footer />

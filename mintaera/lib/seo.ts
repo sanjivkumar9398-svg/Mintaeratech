@@ -227,7 +227,7 @@ export function organizationSchema() {
     name: BRAND,
     alternateName: ["Mintaera", "Mintaera Tech", "MintaeraTech"],
     url: SITE_URL,
-    logo: abs("/favicon.svg"),
+    logo: abs("/android-chrome-512x512.png"),
     image: abs(OG_IMAGE),
     email: site.email,
     description:

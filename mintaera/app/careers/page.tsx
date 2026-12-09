@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema, faqSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { PageHero, Heading, CardGrid, CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
@@ -6,15 +9,18 @@ import Faq from "@/components/Faq";
 import { careers } from "@/content/company";
 import { stats, site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Careers | Mintaera Technologies",
-  description: "Join Mintaera Technologies. Build software, data and AI systems with a handpicked team.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Careers: Software, Data & AI Jobs in Jaipur",
+  description: "Join Mintaera Technologies in Jaipur or remotely. Open roles in software engineering, data engineering, AI/ML, QA and delivery with real client projects and senior mentors.",
+  path: "/careers/",
+  keywords: ["IT jobs in Jaipur","software developer jobs Jaipur","data engineer jobs","AI ML jobs India","remote developer jobs India","Mintaera careers"],
+});
 
 export default function CareersPage() {
   const apply = `mailto:${site.email}?subject=${encodeURIComponent("Job application")}`;
   return (
     <>
+      <JsonLd data={[breadcrumbSchema([{ name: "Careers", path: "/careers/" }]), faqSchema(careers.faqs)]} />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Careers" }]}
         eyebrow="Careers"

@@ -101,6 +101,27 @@ those submissions are dropped. The secret stops anyone posting to your sheet dir
 **If saving ever fails** (e.g. the variables aren't set), the visitor sees a message with a one-click
 "email it to us instead" link, so the lead isn't lost.
 
+## SEO and AI search (GEO)
+
+Built in, on every page:
+
+- **Titles, descriptions and keywords**: page-specific, keyword-first titles and meta descriptions; keyword sets per service and industry in `lib/seo.ts` (`serviceSeo`, `industrySeo`, `baseKeywords`).
+- **Canonical links, Open Graph and Twitter cards**: correct link previews on LinkedIn, WhatsApp, X and Slack, using `public/og-image.png` (case studies use their own photo).
+- **Structured data (schema.org JSON-LD)**: Organization and ProfessionalService (with the Jaipur address, email and social profiles), WebSite, Service, FAQPage, BreadcrumbList, Article/BlogPosting and Person (advisors). This is what Google rich results and AI assistants read.
+- **`/sitemap.xml`**: every page, generated automatically from the content files.
+- **`/robots.txt`**: open to Google, Bing and AI crawlers (ChatGPT, Claude, Perplexity, Gemini, Apple), with the form endpoint excluded.
+- **`/llms.txt`** (`public/llms.txt`): a plain-language summary of Mintaera, its services, case study results and FAQs for AI answer engines. Update it when you add services or case studies, and replace `mintaeratech.vercel.app` in it when you move to your own domain.
+- **Local signals**: `geo.region` / `geo.placename` meta tags and the postal address in structured data.
+
+### After you connect your own domain
+
+1. In Vercel → Settings → Environment Variables add `NEXT_PUBLIC_SITE_URL` = `https://www.mintaeratech.com` (your final domain), then redeploy. Canonical links, the sitemap and structured data switch to it.
+2. **Google Search Console** (search.google.com/search-console): add the domain, choose the *HTML tag* method, copy the code from `content="..."` into a Vercel variable `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, redeploy and click Verify. Then submit `https://www.mintaeratech.com/sitemap.xml`.
+3. **Bing Webmaster Tools**: import the site from Search Console (this also feeds ChatGPT and Copilot search).
+4. **Google Business Profile**: create or update the Jaipur listing with the same name, address and website; it drives "near me" and map results.
+
+To change a page's search title or keywords, edit `lib/seo.ts` (services, industries, case studies) or the `pageMeta({...})` block at the top of the page file.
+
 ## Project structure
 
 ```

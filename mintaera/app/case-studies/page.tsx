@@ -1,19 +1,25 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { ArrowUpRight, ChevronRight } from "lucide-react";
 import { CtaBand } from "@/components/page";
 import { Reveal } from "@/components/ui";
 import CaseStudyBrowser from "@/components/CaseStudyBrowser";
 import { caseStudies } from "@/content/caseStudies";
 
-export const metadata: Metadata = {
-  title: "Case Studies | Mintaera Technologies",
-  description: "Problems solved, with the numbers to prove it. Software, data and AI projects delivered by Mintaera.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Case Studies: AI, Power BI & Staff Augmentation",
+  description: "Real results from Mintaera projects: AI vehicle damage detection that settles insurance claims in minutes, faster bank BI, 40-50% less data effort and 2.3x sprint velocity.",
+  path: "/case-studies/",
+  keywords: ["software case studies","AI case study insurance","Power BI case study","Azure data platform case study","staff augmentation case study"],
+});
 
 export default function CaseStudiesPage() {
   const featured = caseStudies.slice(0, 3);
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Case Studies", path: "/case-studies/" }])} />
       {/* Hero: light brand fade (white → mint → teal), big headline + featured results */}
       <section className="relative overflow-hidden pb-20 pt-32 md:pb-28 md:pt-40">
         <div

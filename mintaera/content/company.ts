@@ -22,7 +22,7 @@ export const about = {
     paragraphs: [
       "Too many businesses had the ambition but not the right partner. They worked with vendors who promised everything, delivered late and disappeared after go-live.",
       "Mintaera was built to be different: technology-driven growth consultants who stay accountable from the first call to long after launch. We handpick only the top 1% of professionals, and we measure our success by our clients’ results.",
-      "[Add your founding story, founder names and milestones here.]",
+      "Today we are a team of 50+ technology professionals based in Jaipur, India, with 250+ projects delivered for clients across North America, Europe, the Middle East and Asia-Pacific. Our work ranges from AI that settles insurance claims in minutes and Power BI platforms for banks and manufacturers to senior engineers embedded in fast-growing product teams. Our mission stays the same: empower organisations with innovative technology and exceptional talent, and be the partner they trust to deliver.",
     ],
   },
   pillars: [
@@ -40,7 +40,7 @@ export const about = {
   ],
   /**
    * ADVISORS (About page). To add a photo, put a square image (at least 600x600)
-   * in public/team/ and set `image` to its path, e.g. "/team/advisor-1.jpg".
+   * in public/team/ and set `image` to its path, e.g. "/team/advisor-1.webp" (WebP or JPG).
    * Leave linkedin as "" to hide the LinkedIn button.
    */
   advisors: [
@@ -48,14 +48,14 @@ export const about = {
       name: "Yogesh Singh",
       title: "VP of Quality & Engineering",
       bio: "",
-      image: "/team/advisor-1.jpg",
+      image: "/team/advisor-1.webp",
       linkedin: "",
     },
     {
       name: "Raghav Gaur",
       title: "President of Sales",
       bio: "",
-      image: "/team/advisor-2.jpg",
+      image: "/team/advisor-2.webp",
       linkedin: "",
     },
   ] as { name: string; title: string; bio: string; image: string; linkedin: string }[],

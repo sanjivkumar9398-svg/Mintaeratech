@@ -36,7 +36,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "BFSI",
     service: "Computer Vision",
     title: "AI vehicle damage detection for a leading private insurer",
-    image: "/case-studies/insurance.jpg",
+    image: "/case-studies/insurance.webp",
     summary:
       "Motor claims at one of India's leading private general insurers waited 10 to 12 days for a physical inspection. We built RAPID, an AI image analytics platform that assesses vehicle damage from photos and estimates repair costs, so many claims now settle on the spot.",
     facts: [
@@ -90,7 +90,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "BFSI",
     service: "Analytics & BI",
     title: "Faster, mobile-ready business intelligence for a private-sector bank",
-    image: "/case-studies/fintech.jpg",
+    image: "/case-studies/fintech.webp",
     summary:
       "A private-sector Indian bank, established in 1994, ran its reporting on Excel, SAS and SSAS cubes that took three hours to refresh. We moved it to interactive Power BI reports on an Azure data warehouse, cutting refresh time to one hour and putting dashboards on every device.",
     facts: [
@@ -144,7 +144,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "Manufacturing",
     service: "Data Engineering",
     title: "Scalable Azure and Power BI analytics for a global chemical manufacturer",
-    image: "/case-studies/manufacturing.jpg",
+    image: "/case-studies/manufacturing.webp",
     summary:
       "A chemical manufacturer belonging to a Fortune 500 group, with 18 plants across three countries, needed one analytics platform for its whole data estate. We built an Azure data platform with Power BI on top, replacing manual reports with daily dashboards and reducing data management effort by 40 to 50%.",
     facts: [
@@ -204,7 +204,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "HR Tech",
     service: "Staff Augmentation",
     title: "How 3 embedded engineers doubled sprint velocity for an HR tech SaaS",
-    image: "/case-studies/technology.jpg",
+    image: "/case-studies/technology.webp",
     summary:
       "Three embedded engineers lifted sprint velocity 2.3x and shipped 4 stalled features in 3 months for a workforce management SaaS, saving $392,400 a year compared with hiring in the US.",
     facts: [

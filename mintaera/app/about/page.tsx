@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema, personSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { Check, UserRound } from "lucide-react";
 import { LinkedinIcon } from "@/components/SocialIcons";
 import { PageHero, Heading, CtaBand } from "@/components/page";
@@ -8,14 +11,17 @@ import { Process, Testimonials } from "@/components/SectionsMid";
 import { about } from "@/content/company";
 import { stats, site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "About Us | Mintaera Technologies",
-  description: "Technology-driven growth consultants. Learn who we are, how we work and what we believe.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "About Us: Software & AI Company in Jaipur",
+  description: "Mintaera Technologies is a software, data and AI company in Jaipur, India. Meet our advisors, see how we work and why clients trust us with engineering and staffing.",
+  path: "/about/",
+  keywords: ["about Mintaera Technologies","IT company Jaipur","software company Jaipur Rajasthan","technology consultants India"],
+});
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={[breadcrumbSchema([{ name: "About Us", path: "/about/" }]), ...about.advisors.map((a) => personSchema({ name: a.name, jobTitle: a.title, image: a.image }))]} />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
         eyebrow="About Mintaera"

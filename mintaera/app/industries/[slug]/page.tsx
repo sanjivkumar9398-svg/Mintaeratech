@@ -46,7 +46,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         title={ind.headline}
         accent={ind.accent}
         intro={ind.intro}
-        primary={{ label: "Book a Discovery Call", href: site.bookingUrl }}
+        primary={{ label: "Book a Discovery Call", href: site.contactUrl }}
         secondary={{ label: "See Our Work", href: "/case-studies/" }}
       />
 

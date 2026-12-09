@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMeta, articleSchema, breadcrumbSchema, isoDate } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { PageHero, CtaBand } from "@/components/page";
@@ -10,8 +12,17 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const a = findArticle((await params).slug);
-  return { title: a ? `${a.title} | Mintaera Insights` : "Insights | Mintaera", description: a?.excerpt };
+  const slug = (await params).slug;
+  const a = findArticle(slug);
+  if (!a) return { title: "Insights" };
+  return pageMeta({
+    title: a.title,
+    description: a.excerpt,
+    path: `/insights/${slug}/`,
+    type: "article",
+    publishedTime: isoDate(a.date),
+    keywords: [a.category, `${a.category} insights`, "technology leadership", "Mintaera insights"],
+  });
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -20,6 +31,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const more = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
   return (
     <>
+      <JsonLd
+        data={[
+          articleSchema({ title: a.title, description: a.excerpt, path: `/insights/${a.slug}/`, date: isoDate(a.date) }),
+          breadcrumbSchema([{ name: "Insights", path: "/insights/" }, { name: a.title, path: `/insights/${a.slug}/` }]),
+        ]}
+      />
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Insights", href: "/insights/" }, { label: a.category }]}
         eyebrow={`${a.category} · ${a.date} · ${a.read}`}

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { pageMeta } from "@/lib/seo";
 import { PageHero } from "@/components/page";
 
-export const metadata: Metadata = { title: "Terms of Service | Mintaera Technologies" };
+export const metadata: Metadata = pageMeta({ title: "Terms of Service", description: "Terms of Service for the Mintaera Technologies website and services.", path: "/terms/" });
 
 // ⚠ Template text: have this reviewed by your legal advisor before going live.
 const sections = [
@@ -18,6 +21,7 @@ const sections = [
 export default function Page() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema([{ name: "Terms of Service", path: "/terms/" }])} />
       <PageHero crumbs={[{ label: "Home", href: "/" }, { label: "Terms of Service" }]} eyebrow="Legal" title="Terms of Service" intro="Last updated: [date]" />
       <section className="bg-white py-16 md:py-24">
         <div className="container max-w-3xl">

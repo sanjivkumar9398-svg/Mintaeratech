@@ -7,6 +7,26 @@ const imageCache = [{ key: "Cache-Control", value: "public, max-age=2592000, sta
 const nextConfig = {
   reactStrictMode: true,
   trailingSlash: true,
+  // Old Wix URLs that Google still has indexed → matching pages on the new site (permanent 308)
+  async redirects() {
+    const to = (source, destination) => ({ source, destination, permanent: true });
+    return [
+      to("/about-us", "/about/"),
+      to("/about-us/", "/about/"),
+      to("/contact-us", "/contact/"),
+      to("/contact-us/", "/contact/"),
+      to("/our-services", "/services/"),
+      to("/our-services/", "/services/"),
+      to("/service-page/:slug*", "/services/"),
+      to("/portfolio", "/case-studies/"),
+      to("/portfolio/", "/case-studies/"),
+      to("/blog", "/insights/"),
+      to("/blog/:path*", "/insights/"),
+      to("/post/:slug*", "/insights/"),
+      to("/home", "/"),
+      to("/home/", "/"),
+    ];
+  },
   async headers() {
     return [
       { source: "/hero/:path*", headers: imageCache },

@@ -8,7 +8,7 @@ import { site } from "@/content/site";
  * (e.g. https://www.mintaeratech.com). Canonical links, the sitemap, robots.txt and
  * structured data all use it.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://mintaeratech.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.mintaeratech.com").replace(/\/$/, "");
 export const BRAND = "Mintaera Technologies";
 export const SHORT = "Mintaera";
 export const OG_IMAGE = "/og-image.png";

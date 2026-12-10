@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { site } from "@/content/site";
 
@@ -14,11 +14,6 @@ export default function ContactForm() {
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [mailto, setMailto] = useState("");
-  const [minDate, setMinDate] = useState<string | undefined>(undefined);
-  useEffect(() => {
-    const n = new Date(Date.now() - new Date().getTimezoneOffset() * 60000);
-    setMinDate(n.toISOString().slice(0, 10) + "T00:00"); // from today; midnight keeps the 15-minute steps on :00/:15/:30/:45
-  }, []);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -31,15 +26,8 @@ export default function ContactForm() {
     const utm = ["utm_source", "utm_medium", "utm_campaign"].map((k) => params.get(k)).filter(Boolean).join(" / ");
     const source = utm || (document.referrer && !document.referrer.includes(window.location.host) ? document.referrer : "Direct");
 
-    // Optional preferred call time, shown with the visitor's own time zone (e.g. "Thu, 11 Dec 2026, 3:30 pm (Asia/Kolkata, GMT+5:30)")
-    const preferredRaw = get("preferred");
-    let preferred = "";
-    if (preferredRaw) {
-      const when = new Date(preferredRaw);
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "local time";
-      const offset = new Intl.DateTimeFormat("en-GB", { timeZoneName: "shortOffset" }).formatToParts(when).find((x) => x.type === "timeZoneName")?.value ?? "";
-      preferred = `${when.toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true })} (${tz}${offset ? `, ${offset}` : ""})`;
-    }
+    // Optional free-text preferred call time, e.g. "Tuesday after 3 pm IST"
+    const preferred = get("preferred").trim();
 
     const body = `Name: ${get("name")}\nEmail: ${get("email")}\nCompany: ${get("company") || "-"}${preferred ? `\nPreferred call time: ${preferred}` : ""}\n\n${get("message")}`;
     setMailto(`mailto:${site.email}?subject=${encodeURIComponent("New enquiry from " + get("name"))}&body=${encodeURIComponent(body)}`);
@@ -106,9 +94,8 @@ export default function ContactForm() {
           <input name="company" className={field} placeholder="Company name" />
         </label>
         <label className="block">
-          <span className="mb-1.5 block text-xs text-ink/60">Preferred call date &amp; time (optional)</span>
-          <input name="preferred" type="datetime-local" min={minDate} step={900} className={`${field} [color-scheme:light]`} aria-describedby="preferred-hint" />
-          <span id="preferred-hint" className="mt-1.5 block text-[11px] text-ink/40">Your local time. We’ll confirm by email.</span>
+          <span className="mb-1.5 block text-xs text-ink/60">Preferred time to talk (optional)</span>
+          <input name="preferred" maxLength={120} className={field} placeholder="e.g. Tuesday after 3 pm IST" />
         </label>
       </div>
       <label className="mt-4 block">

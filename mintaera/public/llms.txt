@@ -6,8 +6,8 @@
 - Company: Mintaera Technologies
 - Location: 115/116 Ajmer Road, Parshvanth Colony, Jaipur, RJ 302019, India
 - Email: business@mintaeratech.com
-- Website: https://mintaeratech.vercel.app/
-- Contact form: https://mintaeratech.vercel.app/contact/
+- Website: https://www.mintaeratech.com/
+- Contact form: https://www.mintaeratech.com/contact/
 - LinkedIn: https://www.linkedin.com/company/mintaera-tech/
 - Clients include: Celebal Technologies, InfoObjects, To The New, Infosys, NES
 - Engagement models: fixed-price projects, monthly sprints, dedicated teams and staff augmentation
@@ -16,49 +16,49 @@
 ## Services
 
 ### Engineering
-- [Custom Software Development Company](https://mintaeratech.vercel.app/services/custom-software/): Custom software development services from Mintaera: secure, scalable business applications built in fixed-scope sprints by senior engineers. India-based, delivering worldwide.
-- [Web Application Development Services](https://mintaeratech.vercel.app/services/web-applications/): Web application development with React, Next.js and Node.js. Fast, secure web apps, portals and SaaS platforms built by Mintaera's senior full-stack engineers.
-- [Mobile App Development Company](https://mintaeratech.vercel.app/services/mobile-apps/): iOS and Android mobile app development, native and cross-platform (React Native, Flutter). Mintaera designs, builds and supports apps your customers use daily.
-- [Cloud & DevOps Services (AWS, Azure, GCP)](https://mintaeratech.vercel.app/services/cloud-and-devops/): Cloud and DevOps services on AWS, Azure and Google Cloud: CI/CD pipelines, infrastructure as code, Kubernetes and monitoring that make releases fast and safe.
-- [Cloud Migration Services](https://mintaeratech.vercel.app/services/cloud-migration/): Cloud migration services to AWS, Azure and Google Cloud with zero-downtime cutovers, cost planning and modernization. Move legacy workloads safely with Mintaera.
-- [MVP Development Services for Startups](https://mintaeratech.vercel.app/services/mvp-development/): MVP development for startups and new products: launch a working product in weeks, validate with real users and scale on a clean codebase. Fixed-price MVP builds.
+- [Custom Software Development Company](https://www.mintaeratech.com/services/custom-software/): Custom software development services from Mintaera: secure, scalable business applications built in fixed-scope sprints by senior engineers. India-based, delivering worldwide.
+- [Web Application Development Services](https://www.mintaeratech.com/services/web-applications/): Web application development with React, Next.js and Node.js. Fast, secure web apps, portals and SaaS platforms built by Mintaera's senior full-stack engineers.
+- [Mobile App Development Company](https://www.mintaeratech.com/services/mobile-apps/): iOS and Android mobile app development, native and cross-platform (React Native, Flutter). Mintaera designs, builds and supports apps your customers use daily.
+- [Cloud & DevOps Services (AWS, Azure, GCP)](https://www.mintaeratech.com/services/cloud-and-devops/): Cloud and DevOps services on AWS, Azure and Google Cloud: CI/CD pipelines, infrastructure as code, Kubernetes and monitoring that make releases fast and safe.
+- [Cloud Migration Services](https://www.mintaeratech.com/services/cloud-migration/): Cloud migration services to AWS, Azure and Google Cloud with zero-downtime cutovers, cost planning and modernization. Move legacy workloads safely with Mintaera.
+- [MVP Development Services for Startups](https://www.mintaeratech.com/services/mvp-development/): MVP development for startups and new products: launch a working product in weeks, validate with real users and scale on a clean codebase. Fixed-price MVP builds.
 
 ### Data & AI
-- [AI & Machine Learning Development Services](https://mintaeratech.vercel.app/services/ai-and-machine-learning/): AI and machine learning development: predictive models, computer vision and NLP built on Azure ML, Databricks and Python, taken from proof of concept to production.
-- [Generative AI Development & Consulting](https://mintaeratech.vercel.app/services/generative-ai/): Generative AI development and consulting: LLM apps, RAG search over your documents, copilots and content automation built securely on OpenAI, Azure OpenAI and Claude.
-- [AI Agent & Chatbot Development](https://mintaeratech.vercel.app/services/ai-agents-and-chatbots/): AI agents and chatbots that answer customers, qualify leads and complete tasks in your systems. Custom AI agent development with guardrails, analytics and human handoff.
-- [Intelligent Automation & AI Workflow Services](https://mintaeratech.vercel.app/services/intelligent-automation/): Intelligent automation services combining AI, RPA and integrations to remove manual work from finance, operations and support. Measurable hours saved in weeks.
-- [Data Engineering Services (Azure, Databricks)](https://mintaeratech.vercel.app/services/data-engineering/): Data engineering services on Azure Data Factory, Databricks, Snowflake and SQL: reliable pipelines, data lakes and warehouses that give every team one source of truth.
-- [Power BI & Business Intelligence Consulting](https://mintaeratech.vercel.app/services/analytics-and-bi/): Power BI consulting and business intelligence services: interactive dashboards, data models and self-service reporting that cut reporting effort by up to 50%.
+- [AI & Machine Learning Development Services](https://www.mintaeratech.com/services/ai-and-machine-learning/): AI and machine learning development: predictive models, computer vision and NLP built on Azure ML, Databricks and Python, taken from proof of concept to production.
+- [Generative AI Development & Consulting](https://www.mintaeratech.com/services/generative-ai/): Generative AI development and consulting: LLM apps, RAG search over your documents, copilots and content automation built securely on OpenAI, Azure OpenAI and Claude.
+- [AI Agent & Chatbot Development](https://www.mintaeratech.com/services/ai-agents-and-chatbots/): AI agents and chatbots that answer customers, qualify leads and complete tasks in your systems. Custom AI agent development with guardrails, analytics and human handoff.
+- [Intelligent Automation & AI Workflow Services](https://www.mintaeratech.com/services/intelligent-automation/): Intelligent automation services combining AI, RPA and integrations to remove manual work from finance, operations and support. Measurable hours saved in weeks.
+- [Data Engineering Services (Azure, Databricks)](https://www.mintaeratech.com/services/data-engineering/): Data engineering services on Azure Data Factory, Databricks, Snowflake and SQL: reliable pipelines, data lakes and warehouses that give every team one source of truth.
+- [Power BI & Business Intelligence Consulting](https://www.mintaeratech.com/services/analytics-and-bi/): Power BI consulting and business intelligence services: interactive dashboards, data models and self-service reporting that cut reporting effort by up to 50%.
 
 ### Consulting & Teams
-- [Technology Consulting & IT Strategy](https://mintaeratech.vercel.app/services/technology-consulting/): Technology consulting and IT strategy for growing companies: architecture reviews, roadmaps, vendor selection and fractional CTO support from experienced engineers.
-- [Product Strategy & Discovery Services](https://mintaeratech.vercel.app/services/product-strategy/): Product strategy and discovery: user research, roadmaps and prioritisation that turn ideas into products customers pay for. Workshops and ongoing product leadership.
-- [Dedicated Development Teams](https://mintaeratech.vercel.app/services/dedicated-teams/): Dedicated development teams of vetted engineers, QA and designers who work only on your product. Scale up or down monthly with Mintaera's offshore development center in India.
-- [IT Staff Augmentation Services](https://mintaeratech.vercel.app/services/staff-augmentation/): IT staff augmentation services: senior developers, data engineers and QA who join your team in days, work in your tools and cost up to 65% less than local hires.
+- [Technology Consulting & IT Strategy](https://www.mintaeratech.com/services/technology-consulting/): Technology consulting and IT strategy for growing companies: architecture reviews, roadmaps, vendor selection and fractional CTO support from experienced engineers.
+- [Product Strategy & Discovery Services](https://www.mintaeratech.com/services/product-strategy/): Product strategy and discovery: user research, roadmaps and prioritisation that turn ideas into products customers pay for. Workshops and ongoing product leadership.
+- [Dedicated Development Teams](https://www.mintaeratech.com/services/dedicated-teams/): Dedicated development teams of vetted engineers, QA and designers who work only on your product. Scale up or down monthly with Mintaera's offshore development center in India.
+- [IT Staff Augmentation Services](https://www.mintaeratech.com/services/staff-augmentation/): IT staff augmentation services: senior developers, data engineers and QA who join your team in days, work in your tools and cost up to 65% less than local hires.
 
 ### Optimization
-- [Legacy Application Modernization Services](https://mintaeratech.vercel.app/services/legacy-modernization/): Legacy application modernization: re-platform, re-architect and migrate old systems to modern, cloud-ready software without disrupting your business.
-- [Application Performance Optimization](https://mintaeratech.vercel.app/services/performance-tuning/): Application performance tuning: find and fix slow pages, APIs and database queries so your software is faster, more reliable and cheaper to run.
-- [Cloud Cost Optimization Services](https://mintaeratech.vercel.app/services/cloud-cost-optimization/): Cloud cost optimization for AWS, Azure and GCP: rightsizing, reserved capacity, autoscaling and architecture fixes that lower your monthly cloud bill without slowing you down.
-- [QA & Software Testing Services](https://mintaeratech.vercel.app/services/qa-and-testing/): QA and software testing services: test automation with Cypress, Playwright and Selenium, plus manual, API and performance testing that cuts regression bugs.
-- [Software & Code Audit Services](https://mintaeratech.vercel.app/services/software-audit/): Independent software and code audits: architecture, security, code quality and scalability reviewed by senior engineers, with a clear prioritised fix list.
-- [Software Support & Maintenance Services](https://mintaeratech.vercel.app/services/support-and-maintenance/): Software support and maintenance with SLAs: monitoring, bug fixes, security updates and small enhancements so your applications keep running smoothly.
+- [Legacy Application Modernization Services](https://www.mintaeratech.com/services/legacy-modernization/): Legacy application modernization: re-platform, re-architect and migrate old systems to modern, cloud-ready software without disrupting your business.
+- [Application Performance Optimization](https://www.mintaeratech.com/services/performance-tuning/): Application performance tuning: find and fix slow pages, APIs and database queries so your software is faster, more reliable and cheaper to run.
+- [Cloud Cost Optimization Services](https://www.mintaeratech.com/services/cloud-cost-optimization/): Cloud cost optimization for AWS, Azure and GCP: rightsizing, reserved capacity, autoscaling and architecture fixes that lower your monthly cloud bill without slowing you down.
+- [QA & Software Testing Services](https://www.mintaeratech.com/services/qa-and-testing/): QA and software testing services: test automation with Cypress, Playwright and Selenium, plus manual, API and performance testing that cuts regression bugs.
+- [Software & Code Audit Services](https://www.mintaeratech.com/services/software-audit/): Independent software and code audits: architecture, security, code quality and scalability reviewed by senior engineers, with a clear prioritised fix list.
+- [Software Support & Maintenance Services](https://www.mintaeratech.com/services/support-and-maintenance/): Software support and maintenance with SLAs: monitoring, bug fixes, security updates and small enhancements so your applications keep running smoothly.
 
 ## Industries
-- [Fintech](https://mintaeratech.vercel.app/industries/fintech/): Payments, lending and banking platforms where security, uptime and compliance are designed in from the first line of code.
-- [Insurance](https://mintaeratech.vercel.app/industries/insurance/): From quoting to claims, we help carriers, brokers and MGAs replace manual work with fast, automated and customer-friendly systems.
-- [Healthcare](https://mintaeratech.vercel.app/industries/healthcare/): We build secure patient apps, clinical tools and data platforms that improve care while meeting strict privacy requirements.
-- [Retail & eCommerce](https://mintaeratech.vercel.app/industries/retail-and-ecommerce/): Storefronts, personalisation and inventory systems that lift conversion, recover lost revenue and keep shelves stocked.
-- [Manufacturing](https://mintaeratech.vercel.app/industries/manufacturing/): We connect machines, people and systems so manufacturers can reduce downtime, improve quality and plan with confidence.
-- [Logistics](https://mintaeratech.vercel.app/industries/logistics/): Tracking, routing and warehouse systems that cut costs, improve delivery times and give customers real-time visibility.
-- [Real Estate](https://mintaeratech.vercel.app/industries/real-estate/): Listings, CRM and property management tools that help agencies, developers and landlords work smarter and serve clients better.
+- [Fintech](https://www.mintaeratech.com/industries/fintech/): Payments, lending and banking platforms where security, uptime and compliance are designed in from the first line of code.
+- [Insurance](https://www.mintaeratech.com/industries/insurance/): From quoting to claims, we help carriers, brokers and MGAs replace manual work with fast, automated and customer-friendly systems.
+- [Healthcare](https://www.mintaeratech.com/industries/healthcare/): We build secure patient apps, clinical tools and data platforms that improve care while meeting strict privacy requirements.
+- [Retail & eCommerce](https://www.mintaeratech.com/industries/retail-and-ecommerce/): Storefronts, personalisation and inventory systems that lift conversion, recover lost revenue and keep shelves stocked.
+- [Manufacturing](https://www.mintaeratech.com/industries/manufacturing/): We connect machines, people and systems so manufacturers can reduce downtime, improve quality and plan with confidence.
+- [Logistics](https://www.mintaeratech.com/industries/logistics/): Tracking, routing and warehouse systems that cut costs, improve delivery times and give customers real-time visibility.
+- [Real Estate](https://www.mintaeratech.com/industries/real-estate/): Listings, CRM and property management tools that help agencies, developers and landlords work smarter and serve clients better.
 
 ## Case studies (results)
-- [AI vehicle damage detection for a leading private insurer](https://mintaeratech.vercel.app/case-studies/ai-vehicle-damage-detection-insurance/): Motor claims at one of India's leading private general insurers waited 10 to 12 days for a physical inspection. We built RAPID, an AI image analytics platform that assesses vehicle damage from photos and estimates repair costs, so many claims now settle on the spot. Results: Minutes claim settlement, down from 10 to 12 days; 60%+ peripheral-damage claims fast-tracked.
-- [Faster, mobile-ready business intelligence for a private-sector bank](https://mintaeratech.vercel.app/case-studies/business-intelligence-private-bank/): A private-sector Indian bank, established in 1994, ran its reporting on Excel, SAS and SSAS cubes that took three hours to refresh. We moved it to interactive Power BI reports on an Azure data warehouse, cutting refresh time to one hour and putting dashboards on every device. Results: 1 hr refresh time, down from 3 hrs; 10 interactive power bi reports.
-- [Scalable Azure and Power BI analytics for a global chemical manufacturer](https://mintaeratech.vercel.app/case-studies/azure-power-bi-analytics-chemical-manufacturer/): A chemical manufacturer belonging to a Fortune 500 group, with 18 plants across three countries, needed one analytics platform for its whole data estate. We built an Azure data platform with Power BI on top, replacing manual reports with daily dashboards and reducing data management effort by 40 to 50%. Results: 40–50% less data management effort; Daily updated statistics.
-- [How 3 embedded engineers doubled sprint velocity for an HR tech SaaS](https://mintaeratech.vercel.app/case-studies/embedded-engineers-hr-tech-saas/): Three embedded engineers lifted sprint velocity 2.3x and shipped 4 stalled features in 3 months for a workforce management SaaS, saving $392,400 a year compared with hiring in the US. Results: 2.3x sprint velocity (34 → 78 points); $392K annual savings vs us hiring (65%).
+- [AI vehicle damage detection for a leading private insurer](https://www.mintaeratech.com/case-studies/ai-vehicle-damage-detection-insurance/): Motor claims at one of India's leading private general insurers waited 10 to 12 days for a physical inspection. We built RAPID, an AI image analytics platform that assesses vehicle damage from photos and estimates repair costs, so many claims now settle on the spot. Results: Minutes claim settlement, down from 10 to 12 days; 60%+ peripheral-damage claims fast-tracked.
+- [Faster, mobile-ready business intelligence for a private-sector bank](https://www.mintaeratech.com/case-studies/business-intelligence-private-bank/): A private-sector Indian bank, established in 1994, ran its reporting on Excel, SAS and SSAS cubes that took three hours to refresh. We moved it to interactive Power BI reports on an Azure data warehouse, cutting refresh time to one hour and putting dashboards on every device. Results: 1 hr refresh time, down from 3 hrs; 10 interactive power bi reports.
+- [Scalable Azure and Power BI analytics for a global chemical manufacturer](https://www.mintaeratech.com/case-studies/azure-power-bi-analytics-chemical-manufacturer/): A chemical manufacturer belonging to a Fortune 500 group, with 18 plants across three countries, needed one analytics platform for its whole data estate. We built an Azure data platform with Power BI on top, replacing manual reports with daily dashboards and reducing data management effort by 40 to 50%. Results: 40–50% less data management effort; Daily updated statistics.
+- [How 3 embedded engineers doubled sprint velocity for an HR tech SaaS](https://www.mintaeratech.com/case-studies/embedded-engineers-hr-tech-saas/): Three embedded engineers lifted sprint velocity 2.3x and shipped 4 stalled features in 3 months for a workforce management SaaS, saving $392,400 a year compared with hiring in the US. Results: 2.3x sprint velocity (34 → 78 points); $392K annual savings vs us hiring (65%).
 
 ## Frequently asked questions
 - Q: What types of companies do you work with?
@@ -75,14 +75,14 @@
   A: Our office is in Jaipur, India, and we deliver for clients worldwide with 24/7 support.
 
 ## Insights
-- [How to tell if your business is ready for AI: a practical checklist](https://mintaeratech.vercel.app/insights/is-your-business-ready-for-ai/): Before you invest, check these five foundations. Most failed AI projects skip at least two of them.
-- [Rescuing a stalled software project: the first 30 days](https://mintaeratech.vercel.app/insights/rescuing-a-stalled-software-project/): Deadlines slipped, budget gone, trust low. Here’s how we approach a recovery in the first month.
-- [Five quick wins to cut your cloud bill without slowing down](https://mintaeratech.vercel.app/insights/cut-your-cloud-bill/): Most companies overspend on cloud by a wide margin. These five steps are the fastest way to claw it back.
-- [Build, buy or partner? A decision framework for leaders](https://mintaeratech.vercel.app/insights/build-buy-or-partner/): A simple way to decide whether to build software in-house, buy a product or bring in a partner.
-- [Turning product data into revenue: where to start](https://mintaeratech.vercel.app/insights/turning-product-data-into-revenue/): Your product already knows which customers will grow, churn or buy more. Here’s how to listen.
+- [How to tell if your business is ready for AI: a practical checklist](https://www.mintaeratech.com/insights/is-your-business-ready-for-ai/): Before you invest, check these five foundations. Most failed AI projects skip at least two of them.
+- [Rescuing a stalled software project: the first 30 days](https://www.mintaeratech.com/insights/rescuing-a-stalled-software-project/): Deadlines slipped, budget gone, trust low. Here’s how we approach a recovery in the first month.
+- [Five quick wins to cut your cloud bill without slowing down](https://www.mintaeratech.com/insights/cut-your-cloud-bill/): Most companies overspend on cloud by a wide margin. These five steps are the fastest way to claw it back.
+- [Build, buy or partner? A decision framework for leaders](https://www.mintaeratech.com/insights/build-buy-or-partner/): A simple way to decide whether to build software in-house, buy a product or bring in a partner.
+- [Turning product data into revenue: where to start](https://www.mintaeratech.com/insights/turning-product-data-into-revenue/): Your product already knows which customers will grow, churn or buy more. Here’s how to listen.
 
 ## Company pages
-- [About Mintaera](https://mintaeratech.vercel.app/about/)
-- [Careers](https://mintaeratech.vercel.app/careers/)
-- [Contact](https://mintaeratech.vercel.app/contact/)
-- [Sitemap](https://mintaeratech.vercel.app/sitemap.xml)
+- [About Mintaera](https://www.mintaeratech.com/about/)
+- [Careers](https://www.mintaeratech.com/careers/)
+- [Contact](https://www.mintaeratech.com/contact/)
+- [Sitemap](https://www.mintaeratech.com/sitemap.xml)

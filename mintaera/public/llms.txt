@@ -9,7 +9,7 @@
 - Website: https://www.mintaeratech.com/
 - Contact form: https://www.mintaeratech.com/contact/
 - LinkedIn: https://www.linkedin.com/company/mintaera-tech/
-- Clients include: Celebal Technologies, InfoObjects, To The New, Infosys, NES
+- Clients include: Celebal Technologies, Zomato, To The New, Infosys, NES
 - Engagement models: fixed-price projects, monthly sprints, dedicated teams and staff augmentation
 - Technologies: React, Next.js, Node.js, Python, .NET, React Native, Flutter, AWS, Microsoft Azure, Google Cloud, Azure ML, Databricks, Azure Data Factory, Snowflake, Power BI, OpenAI, Azure OpenAI, Claude, Cypress, Playwright
 

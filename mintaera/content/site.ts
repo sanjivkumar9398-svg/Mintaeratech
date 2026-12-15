@@ -113,7 +113,7 @@ export const stats = [
 // put the image in /public/clients/ and set `logo`, e.g. logo: "/clients/celebal.png"
 export const clients: { name: string; logo?: string }[] = [
   { name: "Celebal Technologies" },
-  { name: "InfoObjects" },
+  { name: "Zomato" },
   { name: "To The New" },
   { name: "Infosys" },
   { name: "NES" },

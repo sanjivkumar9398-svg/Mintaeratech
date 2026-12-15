@@ -18,7 +18,7 @@ export const site = {
   // Every "Book a Discovery Call" button goes to the contact form.
   contactUrl: "/contact/",
   socials: {
-    linkedin: "https://www.linkedin.com/company/mintaera-tech/",
+    linkedin: "https://www.linkedin.com/company/mintaeratech/about/",
     x: "https://x.com/mintaeratech",
     instagram: "https://www.instagram.com/mintaeratech",
   },
